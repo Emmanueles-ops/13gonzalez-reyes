@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmanuel González Reyes 5F</title>
+    <link rel="shortcut icon" href="icono.webp" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header_main">
+        <h1>Bloc de notas</h1>
+    </header>
+    <main class="main_main">
+        <div class="container">
+            <form id="form">
+                <input type="text" placeholder="Input task..." id="input" class="form_input">
+                <button type="submit" class="form_button"><span>Agregar tarea</span></button>
+            </form>
+            <p class="aviso d-none" id="aviso" role="alert">Escribe una tarea antes de agregarla.</p>
+            <div class="tasks-list" id="tasks-list"></div>
+        </div>
+        <template id="template">
+            <div class="task_main yellow">
+                <p>Tarea #1</p>
+                <div class="task_icons-group">
+                    <button class="task_action-btn task_undo-icon d-none">
+                        Undo
+                    </button>
+                    <button class="task_action-btn task_check-icon d-block">
+                        <span>Check</span>
+                    </button>
+                    <button class="task_action-btn task_trash-icon">
+                        <span>Delete</span>
+                    </button>
+                </div>
+            </div>
+        </template>
+    </main>
+    <footer class="footer_main">
+        <p>Crafted with ❤ | NOMBRE COMPLETO - GRUPO</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
